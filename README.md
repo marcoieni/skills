@@ -24,6 +24,7 @@ Directories:
 ```
 Clone https://github.com/marcoieni/skills if absent and install the skills under `skills` for both codex and claude, globally.
 Use symlinks so that when I run git pull on the repository, the skills are automatically updated.
+In the codex and claude skills directories, remove symlinks that point into the clone but no longer lead to a folder containing a `SKILL.md`.
 Merge `settings/claude.json` into `~/.claude/settings.json`, keeping the settings already there.
 ```
 

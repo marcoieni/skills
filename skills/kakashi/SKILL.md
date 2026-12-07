@@ -1,6 +1,6 @@
 ---
-name: lens
-description: Use when the user says "lens".
+name: kakashi
+description: Use when the user says "kakashi".
 ---
 
 Use `akatsuki` to review the current branch and the associated PR. Identify:
