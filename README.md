@@ -28,8 +28,6 @@ In the codex and claude skills directories, remove symlinks that point into the 
 Merge `settings/claude.json` into `~/.claude/settings.json`, keeping the settings already there.
 ```
 
-`git pull` only updates existing skills. Run the prompt again after pulling changes that add, rename or remove skills.
-
 ## Inspired by
 
 * [tstack](https://github.com/t3dotgg/tstack)
