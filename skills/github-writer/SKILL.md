@@ -4,6 +4,7 @@ description: How to push commits and open Prs in GitHub
 disable-model-invocation: false
 ---
 
+* When writing a commit message, keep the body empty.
 * When pushing a commit:
   * if the PR already existed and was opened by your GitHub account, update the description if needed.
   * If this is the last commit you will push:
