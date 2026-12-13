@@ -9,7 +9,7 @@ enabled = false
 [apps.connector_openai_hotline]
 enabled = false
 
-# Disable the ChatGPT Sites skills and the tools provided by the Sites connector.
+# Disable the ChatGPT Sites skills.
 [plugins."sites@openai-curated-remote"]
 enabled = false
 
