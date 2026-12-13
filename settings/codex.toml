@@ -1,3 +1,8 @@
+# Omit plugin recommendations and the install request tool from new chats.
+[features]
+recommended_plugins = false
+tool_suggest = false
+
 # Disable the Pets skills and the tools provided by the Pets connector.
 [plugins."work-pets@openai-curated-remote"]
 enabled = false
