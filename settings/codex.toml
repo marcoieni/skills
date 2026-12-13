@@ -13,5 +13,6 @@ enabled = false
 [plugins."sites@openai-curated-remote"]
 enabled = false
 
+# Disable ChatGPT Sites connector
 [apps.connector_20205bf7d4e99a89d7154bb849718324]
 enabled = false
