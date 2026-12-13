@@ -4,5 +4,8 @@
     "commit": "",
     "pr": "",
     "sessionUrl": false
+  },
+  "skillOverrides": {
+    "init": "off"
   }
 }
