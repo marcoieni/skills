@@ -13,7 +13,7 @@ Directories:
 * `draft-skills/`: Draft skills I am working on (Don't install).
   I might never use them. They might be there just as ideas for the future.
 * `settings/claude.json`: Claude Code settings I use.
-* `settings/codex.toml`: Codex settings I use to disable the Pets skills and tools.
+* `settings/codex.toml`: Codex settings I use.
 
 ## 📚 Docs
 
