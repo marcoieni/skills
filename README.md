@@ -23,7 +23,6 @@ Directories:
 
 ## Prompt to install
 
-Run this prompt on each machine. After pulling changes to `settings/`, rerun the merge steps to update existing installations.
 
 ```
 Clone https://github.com/marcoieni/skills if absent and install the skills under `skills` for both codex and claude, globally.
