@@ -1,0 +1,6 @@
+# Disable the Pets skills and the tools provided by the Pets connector.
+[plugins."work-pets@openai-curated-remote"]
+enabled = false
+
+[apps.connector_openai_chatgpt_pets]
+enabled = false
