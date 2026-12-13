@@ -4,3 +4,7 @@ enabled = false
 
 [apps.connector_openai_chatgpt_pets]
 enabled = false
+
+# Disable the Hotline connector.
+[apps.connector_openai_hotline]
+enabled = false
