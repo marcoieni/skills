@@ -7,5 +7,6 @@
   },
   "skillOverrides": {
     "init": "off"
-  }
+  },
+  "disableClaudeAiConnectors": true
 }
