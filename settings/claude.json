@@ -6,7 +6,11 @@
     "sessionUrl": false
   },
   "skillOverrides": {
-    "init": "off"
+    "init": "off",
+    "fewer-permission-prompts": "off",
+    "anthropic-skills:android-widget-builder": "off",
+    "anthropic-skills:import-memory": "off",
+    "anthropic-skills:iphone-widget-builder": "off"
   },
   "disableClaudeAiConnectors": true
 }

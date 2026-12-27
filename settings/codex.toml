@@ -21,3 +21,7 @@ enabled = false
 # Disable ChatGPT Sites connector
 [apps.connector_20205bf7d4e99a89d7154bb849718324]
 enabled = false
+
+# Disable the Safety Settings connector (ChatGPT parental controls).
+[apps.connector_openai_safety_settings]
+enabled = false
