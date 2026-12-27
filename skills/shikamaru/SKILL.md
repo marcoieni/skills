@@ -4,6 +4,8 @@ description: Use when the user says "shikamaru".
 ---
 
 1. Start a subagent to do what the user asked.
+   - If needed, verify changes with computer use, browser, screenshots or recordings.
+   - Tell me if I can help you verify your work by granting permissions or installing tools.
 2. Use `akatsuki` to review the changes. Identify:
    - correctness, tests and security issues.
    - maintainability issues, like duplicate code or opportunities to write simpler or more idiomatic code. Check if this is the simplest possible solution.
