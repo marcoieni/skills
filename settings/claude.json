@@ -13,5 +13,6 @@
     "anthropic-skills:import-memory": "off",
     "anthropic-skills:iphone-widget-builder": "off"
   },
-  "disableClaudeAiConnectors": true
+  "disableClaudeAiConnectors": true,
+  "enableArtifact": false
 }
