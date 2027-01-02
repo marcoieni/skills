@@ -17,7 +17,10 @@ disable-model-invocation: false
 * When opening a PR, open it in draft. Never mark a PR as ready for review.
 * When you are explaining how you validated your work, don't mention verification steps verified by CI or trivial checks like linting or formatting.
 * Before writing anything (PR title, PR description, comments, etc), check for secrets and private details.
-* When writing a commit hash or a PR/issue number, make the link clickable where it makes sense.
+* Every time you mention a PR, issue or commit, make it a clickable link, also in chat replies, lists, tables and repeated mentions.
+  * Example: `[#131](https://github.com/owner/repo/pull/131)`.
+  * A bare `#131` or commit hash is only fine in text on GitHub about the same repo, because GitHub links it itself.
+  * Before you send a reply, look for bare numbers and hashes and link them.
 
 ## Watching PRs on T3 code: `watch_pull_request`
 
